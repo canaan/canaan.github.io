@@ -8,7 +8,7 @@ title: ネットワークシステムについて語るときに我々の語る�
 
 第一章の1つ目の参考文献は，"銀の弾丸はない"で有名な「人月の神話」は，過去一読していたので，なんとなく想像はできた。しかし，その他の参考文献の存在は全く知らなかった。。。
 
-2つ目の参考文献 [MIT OpenCourseWare. “6.033 Computer System Engineering”](https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/) は動画公開されている。
+2つ目の参考文献 [MIT OpenCourseWare. “6.033 Computer System Engineering”](https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/) はシラバスが公開されている。
 一方，そのテキストである3つ目の参考文献 [MIT OpenCourseWare RES.6-004](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/)は，Part I は公開されておらず，Part II は公開されている。しかし，Part II だけでも分量が半端ない。。。
 
 このコースを受講後に読んだ方がいい[書籍](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/readings_open_5_0/)が公開されている。これまた膨大。。。
