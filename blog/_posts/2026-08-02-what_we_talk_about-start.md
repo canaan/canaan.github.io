@@ -10,8 +10,7 @@ title: 「ネットワークシステムについて語るときに我々の語�
 
 二つ目の参考文献 [MIT OpenCourseWare. “6.033 Computer System Engineering”](https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/) はシラバスが公開されている。
 一方，そのテキストである3つ目の参考文献 [MIT OpenCourseWare RES.6-004](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/) は，Part I は公開されておらず，Part II のみ公開されている。しかし，Part II だけでも分量が半端ない。。。
-
-このコースを受講後に読んだ方がいい[書籍](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/readings_open_5_0/)が公開されている。これまた膨大。。。
+あと，このコースを受講後に読んだ方がいい[書籍](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/readings_open_5_0/)が公開されている。これまた膨大。。。
 
 四つ目に取り上げられている参考文献は，[End-to-end arguments in system design](https://dl.acm.org/doi/abs/10.1145/357401.357402)。ChatGPTに概要を聞いたところ，
 > インターネット設計思想に最も大きな影響を与えた論文の一つであり，「システム全体でしか正しく実現できない機能は、ネットワークやOSの下位層ではなく、アプリケーション（端点）で実装すべきである。」と要約してくれました(エンド・ツー・エンド原則)。
