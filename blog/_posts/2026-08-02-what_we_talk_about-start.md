@@ -6,13 +6,12 @@ title: ネットワークシステムについて語るときに我々の語る�
 [ONIC(Open NetworkIng Conference)](https://www.onic.jp/) の実行委員等々，いろいろな場面でお世話になっている進藤さんが翻訳した[「ネットワークシステムについて語るときに我々の語ること」](https://www.lambdanote.com/products/network-system)を一読した。
 数多くの参考文献に目を通さないままの通読だったので，気が向いたら，調べてみて，ここに感想を書いてみようと思う。
 
-第一章の参考文献にあった"銀の弾丸はない"で有名な「人月の神話」は，過去一読していたので，なんとなく想像はできた。しかし，その他の参考文献の存在は全く知らなかった。。。
+第一章の1つ目の参考文献は，"銀の弾丸はない"で有名な「人月の神話」は，過去一読していたので，なんとなく想像はできた。しかし，その他の参考文献の存在は全く知らなかった。。。
 
 2つ目の参考文献 [MIT OpenCourseWare. “6.033 Computer System Engineering”](https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/) は動画公開されている。
 一方，そのテキストである3つ目の参考文献 [MIT OpenCourseWare RES.6-004](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/)は，Part I は公開されておらず，Part II は公開されている。しかし，Part II だけでも分量が半端ない。。。
 
-このコースを受講後に読んだ方がいい書籍が公開されている。これまた膨大。。。
-[Suggestions for Further Reading](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/readings_open_5_0/)
+このコースを受講後に読んだ方がいい[書籍](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/readings_open_5_0/)が公開されている。これまた膨大。。。
 
 
 
