@@ -22,6 +22,7 @@ title: 「ネットワークシステムについて語るときに我々の語�
 
 最後の二つの参考文献は，現代のコンピューティングシステムやネットワークシステムでも受け継がれていますね。見方を変えれば，原則は進化せず，上に乗せる技術？が発展している？のでしょうか？
 
+---
 参考文献がさらに参考にしている文書やエッセイ
 - MIT OpenCourceWare:
   - [講義テキスト(抜粋)](https://books.google.co.jp/books?id=I-NOcVMGWSUC&pg=PAfrontcover&redir_esc=y#v=onepage&q&f=false)
