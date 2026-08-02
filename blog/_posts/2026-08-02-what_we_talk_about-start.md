@@ -26,7 +26,3 @@ title: 「ネットワークシステムについて語るときに我々の語�
 - MIT OpenCourceWare:
   - [講義テキスト(抜粋)](https://books.google.co.jp/books?id=I-NOcVMGWSUC&pg=PAfrontcover&redir_esc=y#v=onepage&q&f=false)
   - [The Rise of Worse is Better](https://dreamsongs.com/RiseOfWorseIsBetter.html)
-
-
-[5] Butler W. Lampson. “.
--->
