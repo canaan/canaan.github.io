@@ -13,6 +13,10 @@ title: ネットワークシステムについて語るときに我々の語る�
 
 このコースを受講後に読んだ方がいい[書籍](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/readings_open_5_0/)が公開されている。これまた膨大。。。
 
+参考文献がさらに参考にしている文書やエッセイ
+- MIT OpenCourceWare:
+  - [講義テキスト(抜粋)](https://books.google.co.jp/books?id=I-NOcVMGWSUC&pg=PAfrontcover&redir_esc=y#v=onepage&q&f=false)
+  - [The Rise of Worse is Better](https://dreamsongs.com/RiseOfWorseIsBetter.html)
 
 
 <!--
